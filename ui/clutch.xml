@@ -7,19 +7,37 @@
       <Label class="MatchInfo" text="{s:clock}" />
     </Panel>
     <Panel id="Menu" class="Menu Hidden">
-      <Panel class="Head"><Label class="Brand" text="VSEM PRAC" /><Label class="Title" text="CLUTCH" /><Label class="Info" text="{s:sub}" /></Panel>
+      <Panel class="Head">
+        <Label class="Brand" text="VSEM PRAC" />
+        <Panel class="TitleRow"><Label class="Title" text="CLUTCH" /><Label class="MapName" text="{s:map}" /></Panel>
+        <Label id="Result" class="Info Hidden" text="{s:sub}" />
+      </Panel>
       <Panel class="Body">
         <Panel class="Row">
-          <Button id="Map" class="Cell"><Label class="Key" text="КАРТА / MAP" /><Label class="Val" text="{s:map}" /></Button>
-          <Button id="Site" class="Cell"><Label class="Key" text="ПЛЕНТ / SITE" /><Label class="Val" text="{s:site}" /></Button>
+          <Button id="Site" class="Cell SiteCell"><Label class="Key" text="ПЛЕНТ / SITE" /><Label class="Val" text="{s:site}" /><Label class="Next" text="›" /></Button>
+          <Button id="Role" class="Cell RoleCell"><Label class="Key" text="РОЛЬ / ROLE" /><Label class="Val" text="{s:role}" /><Label class="Next" text="›" /></Button>
+          <Button id="Count" class="Cell CountCell"><Label class="Key" text="СОСТАВ / ODDS" /><Label class="Val" text="{s:count}" /><Label class="Next" text="›" /></Button>
         </Panel>
+        <Button id="Start" class="Primary">
+          <Label class="PlayText" text="ИГРАТЬ / PLAY" /><Label class="PlaySite" text="{s:playSite}" />
+        </Button>
         <Panel class="Row">
-          <Button id="Role" class="Cell"><Label class="Key" text="СТОРОНА / ROLE" /><Label class="Val" text="{s:role}" /></Button>
-          <Button id="Count" class="Cell"><Label class="Key" text="ПРОТИВНИКИ / ODDS" /><Label class="Val" text="{s:count}" /></Button>
+          <Button id="Map" class="Secondary"><Label text="{s:mapsLabel}" /></Button>
+          <Button id="Replay" class="Secondary Hidden"><Label text="Повтор / Replay" /></Button>
+          <Button id="Close" class="Secondary"><Label text="Закрыть / Close" /></Button>
         </Panel>
-        <Button id="Start" class="Primary"><Label text="{s:start}" /></Button>
-        <Button id="Replay" class="Secondary"><Label text="Повторить расстановку   /   Replay setup" /></Button>
-        <Button id="Close" class="Secondary"><Label text="Закрыть   /   Close" /></Button>
+        <Panel id="Maps" class="Drawer Hidden">
+          <Panel class="Row">
+            <Button id="Map1" class="Choice"><Label text="{s:map1}" /></Button>
+            <Button id="Map2" class="Choice"><Label text="{s:map2}" /></Button>
+            <Button id="Map3" class="Choice"><Label text="{s:map3}" /></Button>
+            <Button id="Map4" class="Choice"><Label text="{s:map4}" /></Button>
+          </Panel>
+          <Panel id="Travel" class="Directions Hidden">
+            <Label class="Hint" text="Введи в консоли (~) / Enter in the console (~)" />
+            <Label class="Command" text="{s:command}" />
+          </Panel>
+        </Panel>
         <Label class="Tip" text="{s:tip}" />
       </Panel>
     </Panel>

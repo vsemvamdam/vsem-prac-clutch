@@ -2,6 +2,7 @@ import { Instance, Entities, Console } from "cs_script/point_script";
 
 const names={mirage:"Mirage",dust2:"Dust II",anubis:"Anubis",ancient:"Ancient",inferno:"Inferno"};
 const map=Instance.GetMapName().split("/").pop().replace(/^de_/,"");
+const otherMaps=Object.keys(names).filter(key=>key!==map);
 const clock=()=>Instance.GetGameTime(), cmd=s=>Console.ServerCommand(s);
 const log=(event,data={})=>Console.Log("[VSEM_CLUTCH] "+event+" "+JSON.stringify(data));
 const players=()=>Instance.GetAllPlayerControllers().filter(c=>c.IsValid()&&c.IsConnected());
@@ -50,6 +51,7 @@ function plan(site,mode,n,seed,p){
 }
 
 let cfg={location:map,site:"A",role:"hold",n:3},state=null,last=null,menu=false,welcomed=false,releaseKey=true,holdSince=0;
+let mapsOpen=false,destination=null;
 let nextHud=0,streak=0,best=0,played=0,won=0,lastText="",restoreAt=0;
 const defaults=["sv_cheats 1","mp_limitteams 0","mp_autoteambalance 0","mp_freezetime 0","mp_ignore_round_win_conditions 1","mp_warmup_end","mp_roundtime_defuse 60","mp_roundtime 60","mp_match_can_clinch 0","mp_c4timer 40","mp_give_player_c4 1","mp_plant_c4_anywhere 0","bot_zombie 0","mp_respawn_on_death_ct 0","mp_respawn_on_death_t 0","mp_respawn_immunitytime 0","mp_buytime 0","mp_death_drop_grenade 0","mp_friendlyfire 0","bot_auto_vacate 0","bot_quota_mode normal","bot_join_after_player 0","bot_join_delay 0","bot_join_in_warmup 1","bot_difficulty 3","custom_bot_difficulty 3","bot_defer_to_human_goals 0","bot_allow_rogues 0","bot_max_vision_distance_override 10000","bot_dont_shoot 0","bot_ignore_players 0","bot_chatter off","sv_auto_adjust_bot_difficulty 0"];
 function setCfg(){for(const x of defaults)cmd(x);}
@@ -60,12 +62,20 @@ function ui(open){
   hud.SetHasClassForPlayer(slot,"Menu","Hidden",!open);hud.SetHasClassForPlayer(slot,"Match","Hidden",open||!state);
   hud.SetInputCaptureEnabled(slot,open);
   if(!open)return;
-  const fields={map:names[cfg.location],site:cfg.site,role:cfg.role==="hold"?"T  /  Post-plant":"CT  /  Retake",count:"1 v "+cfg.n,
-    sub:lastText||"Удержание и ретейк   /   Post-plant practice",
-    start:cfg.location!==map?"Команда для консоли / Show map command":"Новая расстановка   /   New round",
-    tip:"Меню: E + R или !clutch    ·    Серия "+streak+"    ·    Рекорд "+best};
+  const fields={map:names[map],site:cfg.site,role:cfg.role==="hold"?"T / Post-plant":"CT / Retake",count:"1 v "+cfg.n,
+    sub:lastText,playSite:names[map]+" · "+cfg.site,
+    mapsLabel:mapsOpen?"Скрыть карты / Hide maps":"Другие карты / Maps",
+    command:destination?mapCommand(destination):"",
+    tip:"Меню / Menu   E + R   ·   !clutch"+(played?"     |     Серия "+streak+"   ·   Рекорд "+best:"")};
+  if(mapsOpen)otherMaps.forEach((key,i)=>{
+    fields["map"+(i+1)]=names[key];
+    hud.SetHasClassForPlayer(slot,"Map"+(i+1),"Selected",key===destination);
+  });
   for(const [k,v] of Object.entries(fields))hud.SetDialogVariableStringForPlayer(slot,"Menu",k,v);
-  hud.SetHasClassForPlayer(slot,"Replay","Hidden",!last||cfg.location!==map);
+  hud.SetHasClassForPlayer(slot,"Result","Hidden",!lastText);
+  hud.SetHasClassForPlayer(slot,"Replay","Hidden",!last);
+  hud.SetHasClassForPlayer(slot,"Maps","Hidden",!mapsOpen);
+  hud.SetHasClassForPlayer(slot,"Travel","Hidden",!destination);
 }
 function draw(s){
   const c=human(),hud=layout();if(!c||!hud||menu)return;
@@ -93,15 +103,27 @@ function botTree(role){return "mp_bot_ai_bt scripts/ai/vsem_clutch/"+(role==="ho
 function savedSettings(){
   try{return JSON.parse(Instance.GetSaveData()||"{}")||{};}catch(e){return {};}
 }
+function mapCommand(key){
+  const mount=/\s/.test(MOUNT)?'"'+MOUNT+'"':MOUNT;
+  return "map de_"+key+" customgamemode="+mount;
+}
+function saveDestination(key){
+  destination=key;
+  const data=savedSettings();
+  if(key)data.clutchArrival={...cfg,location:key};
+  else if(data.clutchArrival)delete data.clutchArrival;
+  else return;
+  Instance.SetSaveData(JSON.stringify(data));
+}
+function showDestination(key){
+  mapsOpen=true;saveDestination(key);
+  Console.Log(mapCommand(key));log("MAP_COMMAND",{command:mapCommand(key)});
+  ui(true);
+}
 function begin(replay=false){
   const c=human();if(!c||!SITES[map])return;
   if(players().filter(x=>!x.IsBot()).length!==1){lastText="Открой одиночную локальную сессию";ui(true);return;}
-  if(!replay&&cfg.location!==map){
-    if(!MOUNT){lastText="Открой выбранную карту из списка Workshop";ui(true);return;}
-    Instance.SetSaveData(JSON.stringify({...savedSettings(),clutchArrival:cfg}));
-    lastText="map de_"+cfg.location+" customgamemode="+MOUNT;
-    Console.Log(lastText);log("MAP_COMMAND",{command:lastText});ui(true);return;
-  }
+  mapsOpen=false;saveDestination(null);
   const next=replay&&last?{...last}:{...cfg,seed:Math.floor(Math.random()*2147483647)};
   last=next;cfg={location:map,site:next.site,role:next.role,n:next.n};lastText="";
   state={...next,team:next.role==="hold"?2:3,phase:"clear",deadline:clock()+18,at:clock(),foes:[],kills:0};
@@ -283,7 +305,7 @@ function status(){
     roster:s?roster(s):undefined,team:human()?.GetTeamNumber(),freeze:Instance.IsFreezePeriod(),gun:p?.GetActiveWeapon()?.GetClassName(),c4:!!p?.GetC4(),planterGun:s?.planter?.GetActiveWeapon()?.GetClassName(),planterC4:!!s?.planter?.GetC4(),plan:s?.plan,position:alive(p)?p.GetAbsOrigin():null,bomb:b?.IsValid()?b.GetAbsOrigin():null,firstShot:s?.firstShot,played,won,lastText,
     bots:s?.foes.map(f=>({origin:pawn(f.c)?.GetAbsOrigin(),gun:pawn(f.c)?.GetActiveWeapon()?.GetClassName(),aimed:!!f.target,visible:f.visibleSince!=null}))});
 }
-Instance.OnActivate(()=>{setCfg();cmd("bot_stop 1");cmd("bot_quota 0");cmd("bot_kick");restoreAt=clock()+1;Instance.SetThink(tick);Instance.SetNextThink(clock()+.15);log("BOOT",{map,version:"1.0.0"});});
+Instance.OnActivate(()=>{setCfg();cmd("bot_stop 1");cmd("bot_quota 0");cmd("bot_kick");restoreAt=clock()+1;Instance.SetThink(tick);Instance.SetNextThink(clock()+.15);log("BOOT",{map,version:VERSION});});
 Instance.OnRoundStart(()=>{log("ROUND",{phase:state?.phase});if(state?.phase==="restart"){state.at=clock()-1.6;}});
 Instance.OnPlayerActivate(({player})=>{if(!player.IsBot()){welcomed=false;restoreAt=clock()+1;}});
 Instance.OnBombPlant(e=>{if(state&&["manual","autoplant"].includes(state.phase))live(state,e.plantedC4);});
@@ -300,8 +322,18 @@ Instance.OnGunFire(({weapon})=>{const s=state;if(s?.phase!=="live")return;const 
 Instance.OnCustomHudClicked(({player,layout:which,buttonId:id})=>{
   if(player!==human()||which!==layout()||!menu)return;
   if(id==="Start"){begin();return;}if(id==="Replay"){begin(true);return;}if(id==="Close"){ui(false);return;}
-  if(id==="Map"){const all=Object.keys(names);cfg.location=all[(all.indexOf(cfg.location)+1)%all.length];}
-  if(id==="Site")cfg.site=cfg.site==="A"?"B":"A";if(id==="Role")cfg.role=cfg.role==="hold"?"retake":"hold";if(id==="Count")cfg.n=cfg.n===5?3:cfg.n+1;
+  if(id==="Map"){
+    mapsOpen=!mapsOpen;if(!mapsOpen)saveDestination(null);
+  }else if(/^Map[1-4]$/.test(id)){
+    if(mapsOpen)showDestination(otherMaps[Number(id.slice(3))-1]);
+    return;
+  }else{
+    if(id==="Site")cfg.site=cfg.site==="A"?"B":"A";
+    else if(id==="Role")cfg.role=cfg.role==="hold"?"retake":"hold";
+    else if(id==="Count")cfg.n=cfg.n===5?3:cfg.n+1;
+    else return;
+    if(destination)saveDestination(destination);
+  }
   ui(true);
 });
 Instance.OnPlayerChat(({player,text})=>{
@@ -311,5 +343,8 @@ Instance.OnPlayerChat(({player,text})=>{
 });
 Console.RegisterCheatCommand("clutch_start",s=>configure(s));
 Console.RegisterCheatCommand("clutch_status",status);
-Console.RegisterCheatCommand("clutch_map",s=>{const key=String(s).trim().toLowerCase();if(names[key]){cfg.location=key;begin();}});
+Console.RegisterCheatCommand("clutch_map",s=>{
+  const key=String(s).trim().toLowerCase();
+  if(key===map)begin();else if(otherMaps.includes(key))showDestination(key);
+});
 Console.RegisterCheatCommand("clutch_retry",()=>begin(true));

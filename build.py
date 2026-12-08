@@ -35,6 +35,7 @@ def build(sdk, output, mount, extra):
         approaches=json.loads((ROOT/"data/approaches.json").read_text("utf8"))
         script += "const APPROACHES = "+json.dumps({m:d["sites"] for m,d in approaches.items()},separators=(",",":"))+";\n"
         script += "const MOUNT = "+json.dumps(mount or config["workshopId"])+";\n"
+        script += "const VERSION = "+json.dumps(config["version"])+";\n"
         script += (ROOT/"scripts/clutch.js").read_text("utf8")
         if extra: script += "\n"+extra.read_text("utf-8-sig")
         asset("scripts/vsem_clutch.js",script.encode(),"scripts/vsem_clutch.vjs_c")

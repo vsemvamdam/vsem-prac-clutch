@@ -7,14 +7,14 @@
 ## Как играть
 
 1. Подпишись на карту и открой её через **Играть → Карты мастерской** в CS2. Начальная карта — Mirage.
-2. Выбери **A / B**, **T / CT** и число противников. Нажми **Новая расстановка**. За T удерживай основную атаку, пока не закончится установка. За CT дождись сигнала о закладке и обезвредь C4 обычной клавишей использования.
-3. После раунда **Повторить расстановку** возвращает те же позиции. **Новая расстановка** меняет их. Открыть панель во время игры можно сочетанием **Использовать + Перезарядить** (по умолчанию E + R) или командой `!clutch` в чате.
+2. Нажми зелёную **ИГРАТЬ / PLAY**, чтобы сразу начать на Mirage A против троих. На самой кнопке указаны карта и плент. Для другой расстановки перед стартом нажимай на плент, роль и состав. За T удерживай основную атаку до установки C4. За CT дождись закладки и обезвредь C4 клавишей использования.
+3. После раунда **Повтор / Replay** возвращает те же позиции. **Играть** начинает новый раунд с выбранными параметрами. Чтобы снова открыть панель, удерживай **Использовать + Перезарядить** (по умолчанию E + R) или напиши `!clutch` в чате.
 
 Быстрые команды чата — `!hold b 4`, `!retake a 5`, `!retry` и `!new`. В каждом раунде игрок с самого начала один на своей стороне. При смене роли предыдущие боты покидают сервер до перехода игрока в другую команду.
 
 ## Смена карты
 
-Все десять плентов входят в одну подписку. Выбери карту в панели и нажми **Команда для консоли**. Панель покажет строку, которую следует выполнить в консоли CS2. Её также можно скопировать отсюда. Консоль включается в настройках игры.
+Все десять плентов входят в одну подписку. Открой **Другие карты / Maps**, нажми название нужной карты и выполни показанную команду в консоли CS2. На новой карте раунд начнётся с выбранными параметрами. Пока открыт список, зелёная **Играть** по-прежнему запускает раунд на карте, указанной на кнопке. Консоль включается в настройках игры.
 
 | Карта | Команда |
 |---|---|
@@ -34,11 +34,11 @@
 
 ## English
 
-Subscribe and open **Play → Workshop Maps → VSEM PRAC · Clutch**. Play solo against three, four or five opponents. As T, plant and hold. As CT, let an enemy plant, retake the site and finish the defuse. The bots track your position and pursue you through the map. Their opening shot is tuned for 400–600 ms of visual contact. **Use + Reload** opens the menu. Choose **Replay setup** for the same positions, or **New round** for another draw. To switch from Mirage, enter one of the map commands above in the CS2 console.
+Subscribe and open **Play → Workshop Maps → VSEM PRAC · Clutch**. Click the green **ИГРАТЬ / PLAY** button to start on Mirage A against three opponents. You can change the site, role and odds first. As T, plant and hold. As CT, let an enemy plant, retake the site and finish the defuse. The bots track your position and pursue you through the map. Their opening shot is tuned for 400–600 ms of visual contact. **Use + Reload** opens the menu. Choose **Replay** for the same positions or **Play** for a fresh round. For another map, open **Другие карты / Maps**, choose a destination and enter the displayed command in the CS2 console.
 
 ## Сборка
 
-Готовый ZIP с VPK и исходниками доступен в [GitHub Releases](https://github.com/vsemvamdam/vsem-prac-clutch/releases/tag/v1.0.0). Распакуй его в один каталог. Для запуска без подписки выполни в консоли CS2 `map de_mirage customgamemode="D:/Maps/Clutch/vsem_clutch.vpk"`, подставив свой путь. Для другой площадки замени `de_mirage` в той же команде.
+Готовый ZIP с VPK и исходниками доступен в [GitHub Releases](https://github.com/vsemvamdam/vsem-prac-clutch/releases/latest). Распакуй его в один каталог. Для запуска без подписки выполни в консоли CS2 `map de_mirage customgamemode="D:/Maps/Clutch/vsem_clutch.vpk"`, подставив свой путь. Для другой площадки замени `de_mirage` в той же команде.
 
 Нужны Windows, установленная CS2 с Workshop Tools и Python 3.11+. Из каталога исходников запусти:
 
