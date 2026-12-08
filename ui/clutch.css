@@ -1,0 +1,20 @@
+.Root { width:100%; height:100%; }
+.Hidden { visibility:collapse; }
+.Menu { width:536px; horizontal-align:center; vertical-align:center; background-color:#101917f5; flow-children:down; border:1px solid #536253; border-top:4px solid #c9fa17; }
+.Head { width:100%; padding:19px 24px 12px 24px; flow-children:down; }
+.Brand { font-family:Stratum2; font-size:17px; font-weight:bold; letter-spacing:2px; color:#c9fa17; }
+.Title { font-family:Stratum2; font-size:54px; font-weight:bold; color:#fafbed; }
+.Info,.Tip,.MatchInfo { font-size:17px; color:#ccd4cb; }
+.Body { width:100%; padding:0px 24px 18px 24px; flow-children:down; }
+.Row { width:100%; flow-children:right; }
+.Cell { width:48%; height:58px; margin-right:1%; margin-bottom:4px; background-color:#223029; padding:6px 12px; flow-children:down; }
+.Cell:hover,.Secondary:hover { background-color:#3a4d3e; }
+.Key { font-size:12px; color:#b3c1b6; }
+.Val { font-family:Stratum2; font-size:23px; font-weight:bold; color:#fafbed; }
+.Primary,.Secondary { width:100%; padding:8px 12px; margin-bottom:4px; }
+.Primary { background-color:#c9fa17; } .Primary:hover { background-color:#e0ff72; }
+.Primary Label { color:#142113; font-size:22px; font-weight:bold; }
+.Secondary { background-color:#28352e; } .Secondary Label { color:#e7eee5; font-size:17px; }
+.Tip { margin-top:5px; font-size:15px; }
+.Match { horizontal-align:left; vertical-align:center; width:290px; background-color:#101917dc; border-left:3px solid #c9fa17; padding:9px 13px; flow-children:down; }
+.MatchTitle { font-size:21px; font-weight:bold; color:#ffffff; }.MatchInfo { font-size:16px; }

@@ -1,0 +1,1568 @@
+{
+  "engineBuild": 27215354,
+  "workshopId": "3852752438",
+  "sha256Chunk": "7fd13a038019703ec3e51f6743538982b11068a50b5bca3167f066486e7ab2cf",
+  "notes": "Each matrix row reached a native planted C4. maxAllies counts bots actually assigned to the human team during setup. Opening shots use native rifle-fire events and uninterrupted sight sampled each server tick. A null measurement marks a sample without an active sight interval. Navigation probe values are displacements in Source units during the one-second observation interval. The matrix was accelerated for coverage; the navigation probe used normal game speed.",
+  "matrix": [
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "hold",
+      "n": 3,
+      "seed": 1926976217,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "hold",
+      "n": 4,
+      "seed": 63848170,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "hold",
+      "n": 5,
+      "seed": 2018003985,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "retake",
+      "n": 3,
+      "seed": 638067898,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "retake",
+      "n": 4,
+      "seed": 1311871008,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "seed": 695241602,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "seed": 392546272,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "hold",
+      "n": 4,
+      "seed": 1020072965,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "hold",
+      "n": 5,
+      "seed": 1643365267,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "seed": 1319855654,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "retake",
+      "n": 4,
+      "seed": 190400327,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "retake",
+      "n": 5,
+      "seed": 1581515830,
+      "matched": 3,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "hold",
+      "n": 3,
+      "seed": 1977256427,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "hold",
+      "n": 4,
+      "seed": 95338742,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "hold",
+      "n": 5,
+      "seed": 2124721948,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "retake",
+      "n": 3,
+      "seed": 1618868278,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "retake",
+      "n": 4,
+      "seed": 1879172316,
+      "matched": 3,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "seed": 1903439041,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "seed": 1985439725,
+      "matched": 1,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "hold",
+      "n": 4,
+      "seed": 191699736,
+      "matched": 1,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "hold",
+      "n": 5,
+      "seed": 729917357,
+      "matched": 1,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "seed": 728726550,
+      "matched": 1,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "retake",
+      "n": 4,
+      "seed": 1471156398,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "retake",
+      "n": 5,
+      "seed": 867302302,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "hold",
+      "n": 3,
+      "seed": 1267539126,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "hold",
+      "n": 4,
+      "seed": 1993629915,
+      "matched": 1,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "hold",
+      "n": 5,
+      "seed": 1592763846,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "retake",
+      "n": 3,
+      "seed": 954207521,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "retake",
+      "n": 4,
+      "seed": 814504620,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "seed": 401999935,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "seed": 166285405,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "B",
+      "role": "hold",
+      "n": 4,
+      "seed": 727805034,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "B",
+      "role": "hold",
+      "n": 5,
+      "seed": 1128289475,
+      "matched": 3,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "seed": 134237888,
+      "matched": 1,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "B",
+      "role": "retake",
+      "n": 4,
+      "seed": 669664729,
+      "matched": 3,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "anubis",
+      "site": "B",
+      "role": "retake",
+      "n": 5,
+      "seed": 875361591,
+      "matched": 3,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "A",
+      "role": "hold",
+      "n": 3,
+      "seed": 1299803324,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "A",
+      "role": "hold",
+      "n": 4,
+      "seed": 1871955164,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "A",
+      "role": "hold",
+      "n": 5,
+      "seed": 1271072209,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "A",
+      "role": "retake",
+      "n": 3,
+      "seed": 1880024743,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "A",
+      "role": "retake",
+      "n": 4,
+      "seed": 855853841,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "seed": 151128468,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "seed": 369700695,
+      "matched": 3,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "hold",
+      "n": 4,
+      "seed": 1938082520,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "hold",
+      "n": 5,
+      "seed": 538200970,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "seed": 1328667192,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "retake",
+      "n": 4,
+      "seed": 89415636,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "retake",
+      "n": 5,
+      "seed": 988641248,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "A",
+      "role": "hold",
+      "n": 3,
+      "seed": 1706079835,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "A",
+      "role": "hold",
+      "n": 4,
+      "seed": 1507654417,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "A",
+      "role": "hold",
+      "n": 5,
+      "seed": 538399800,
+      "matched": 0,
+      "nativeSite": "A",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "A",
+      "role": "retake",
+      "n": 3,
+      "seed": 912483230,
+      "matched": 3,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "A",
+      "role": "retake",
+      "n": 4,
+      "seed": 1691124708,
+      "matched": 2,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "seed": 2127666007,
+      "matched": 3,
+      "nativeSite": "A",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "seed": 1661722865,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "hold",
+      "n": 4,
+      "seed": 1090886073,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "hold",
+      "n": 5,
+      "seed": 1460499945,
+      "matched": 0,
+      "nativeSite": "B",
+      "seconds": 40,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "seed": 11798573,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 3
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "retake",
+      "n": 4,
+      "seed": 1265083193,
+      "matched": 2,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 4
+      }
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "retake",
+      "n": 5,
+      "seed": 1382685490,
+      "matched": 1,
+      "nativeSite": "B",
+      "seconds": 38.78125,
+      "maxAllies": 0,
+      "roster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      },
+      "liveRoster": {
+        "humans": 1,
+        "allies": 0,
+        "owner": 1,
+        "enemies": 5
+      }
+    }
+  ],
+  "openingShots": [
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "botSlot": 38,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.46826,
+      "measuredSeconds": 0.5
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "botSlot": 37,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.52439,
+      "measuredSeconds": 0.546875
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "retake",
+      "n": 5,
+      "botSlot": 45,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.49415,
+      "measuredSeconds": 0.515625
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "hold",
+      "n": 5,
+      "botSlot": 10,
+      "weapon": "weapon_m4a1",
+      "selectedSeconds": 0.42472,
+      "measuredSeconds": 0.46875
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "botSlot": 24,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.45086,
+      "measuredSeconds": 0.46875
+    },
+    {
+      "map": "dust2",
+      "site": "A",
+      "role": "retake",
+      "n": 5,
+      "botSlot": 21,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.4638,
+      "measuredSeconds": 0.5
+    },
+    {
+      "map": "dust2",
+      "site": "B",
+      "role": "retake",
+      "n": 4,
+      "botSlot": 41,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.43062,
+      "measuredSeconds": 0.453125
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "hold",
+      "n": 4,
+      "botSlot": 4,
+      "weapon": "weapon_m4a1",
+      "selectedSeconds": 0.43031,
+      "measuredSeconds": 0.453125
+    },
+    {
+      "map": "anubis",
+      "site": "A",
+      "role": "retake",
+      "n": 3,
+      "botSlot": 14,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.44367,
+      "measuredSeconds": 0.46875
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "botSlot": 27,
+      "weapon": "weapon_m4a1",
+      "selectedSeconds": 0.42166,
+      "measuredSeconds": 0.4375
+    },
+    {
+      "map": "ancient",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "botSlot": 26,
+      "weapon": "weapon_m4a1",
+      "selectedSeconds": 0.43319,
+      "measuredSeconds": 0.453125
+    },
+    {
+      "map": "inferno",
+      "site": "B",
+      "role": "retake",
+      "n": 3,
+      "botSlot": 38,
+      "weapon": "weapon_ak47",
+      "selectedSeconds": 0.43401,
+      "measuredSeconds": 0.46875
+    }
+  ],
+  "navigation": [
+    {
+      "map": "mirage",
+      "site": "A",
+      "role": "retake",
+      "botDisplacement": [
+        96.2,
+        199.4,
+        174.9,
+        45.8,
+        179.7
+      ]
+    },
+    {
+      "map": "mirage",
+      "site": "B",
+      "role": "hold",
+      "botDisplacement": [
+        184.9,
+        210.2,
+        175.2,
+        121.1,
+        21.7
+      ]
+    }
+  ],
+  "outcomes": {
+    "defuse": {
+      "map": "mirage",
+      "site": "A",
+      "role": "retake",
+      "n": 4,
+      "seed": 1720617843,
+      "ok": true,
+      "reason": "C4 обезврежена",
+      "kills": 0,
+      "elapsed": 6.28125,
+      "played": 1,
+      "won": 1
+    },
+    "hold": {
+      "map": "mirage",
+      "site": "B",
+      "role": "hold",
+      "n": 3,
+      "seed": 1909122493,
+      "ok": true,
+      "reason": "Все CT устранены",
+      "kills": 0,
+      "elapsed": 0.125,
+      "played": 2,
+      "won": 2
+    },
+    "replay": {
+      "equal": true,
+      "seed": 1909122493
+    }
+  }
+}

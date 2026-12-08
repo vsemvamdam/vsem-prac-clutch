@@ -1,0 +1,27 @@
+<root>
+  <styles><include src="file://{resources}/styles/custom_game/vsem_clutch.css" /></styles>
+  <Panel class="Root">
+    <Panel id="Match" class="Match Hidden" hittest="false">
+      <Label class="Brand" text="VSEM PRAC   /   CLUTCH" />
+      <Label class="MatchTitle" text="{s:match}" />
+      <Label class="MatchInfo" text="{s:clock}" />
+    </Panel>
+    <Panel id="Menu" class="Menu Hidden">
+      <Panel class="Head"><Label class="Brand" text="VSEM PRAC" /><Label class="Title" text="CLUTCH" /><Label class="Info" text="{s:sub}" /></Panel>
+      <Panel class="Body">
+        <Panel class="Row">
+          <Button id="Map" class="Cell"><Label class="Key" text="КАРТА / MAP" /><Label class="Val" text="{s:map}" /></Button>
+          <Button id="Site" class="Cell"><Label class="Key" text="ПЛЕНТ / SITE" /><Label class="Val" text="{s:site}" /></Button>
+        </Panel>
+        <Panel class="Row">
+          <Button id="Role" class="Cell"><Label class="Key" text="СТОРОНА / ROLE" /><Label class="Val" text="{s:role}" /></Button>
+          <Button id="Count" class="Cell"><Label class="Key" text="ПРОТИВНИКИ / ODDS" /><Label class="Val" text="{s:count}" /></Button>
+        </Panel>
+        <Button id="Start" class="Primary"><Label text="{s:start}" /></Button>
+        <Button id="Replay" class="Secondary"><Label text="Повторить расстановку   /   Replay setup" /></Button>
+        <Button id="Close" class="Secondary"><Label text="Закрыть   /   Close" /></Button>
+        <Label class="Tip" text="{s:tip}" />
+      </Panel>
+    </Panel>
+  </Panel>
+</root>
