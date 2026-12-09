@@ -48,4 +48,4 @@ python build.py --sdk "D:/Steam/steamapps/common/Counter-Strike Global Offensive
 
 Для локальной проверки укажи полный путь с прямыми слешами, например `map de_mirage customgamemode="D:/Maps/out/vsem_clutch.vpk"`. Индекс и файл `vsem_clutch_000.vpk` должны лежать рядом. Сборка без `--local` подставляет ID публикации из `data/release.json`. Чтобы удалить версию Workshop, отпишись от карты.
 
-Стандартные уровни загружаются из установленной CS2. Координаты исходных позиций соперников основаны на проекте OpenPrefirePrac (lengran и участники). Уведомление MIT включено в пакет. Для разработки использован Codex, для логотипа серии — ImageGen. На обложке и в галерее использованы кадры CS2. [Лицензия OpenPrefirePrac](licenses/OpenPrefirePrac.txt)
+Стандартные уровни загружаются из установленной CS2. Координаты исходных позиций соперников основаны на проекте OpenPrefirePrac (lengran и участники). Уведомление MIT включено в пакет. На обложке и в галерее использованы кадры CS2. [Лицензия OpenPrefirePrac](licenses/OpenPrefirePrac.txt)
